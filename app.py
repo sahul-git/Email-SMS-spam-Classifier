@@ -11,7 +11,7 @@ ps = PorterStemmer()
 tfidf = pickle.load(open('vectorizer.pkl', 'rb'))
 model = pickle.load(open('model.pkl', 'rb'))
 
-st.title("Email/SMS Span CLassifier")
+st.title("Email/SMS Spam CLassifier")
 input_sms = st.text_area("Enter the message:")
 
 def transform_text(text):
