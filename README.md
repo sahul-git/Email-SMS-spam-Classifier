@@ -131,8 +131,4 @@ This repo already includes:
 
 Useful for deployment targets like Heroku/Render-style setups.
 
-## Current Known Issue
-
-In `app.py`, the title text has a typo (`Span` instead of `Spam`).  
-It does not affect model prediction behavior.
 
